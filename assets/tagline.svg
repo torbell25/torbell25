@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="48" viewBox="0 0 900 48" role="img" aria-label="Director of Operations &amp; Technology. Hospitality and real estate, run on code. Building tools I can host myself">
+  <style>
+    text{font-family:ui-sans-serif, system-ui, -apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:23px;font-weight:650;fill:#EA580C;opacity:0}
+    @keyframes l0{0%{opacity:0;transform:translateY(8px)}0.00%{opacity:0;transform:translateY(8px)}4.00%{opacity:1;transform:none}29.33%{opacity:1;transform:none}33.33%{opacity:0;transform:translateY(-8px)}100%{opacity:0;transform:translateY(-8px)}}@keyframes l1{0%{opacity:0;transform:translateY(8px)}33.33%{opacity:0;transform:translateY(8px)}37.33%{opacity:1;transform:none}62.67%{opacity:1;transform:none}66.67%{opacity:0;transform:translateY(-8px)}100%{opacity:0;transform:translateY(-8px)}}@keyframes l2{0%{opacity:0;transform:translateY(8px)}66.67%{opacity:0;transform:translateY(8px)}70.67%{opacity:1;transform:none}96.00%{opacity:1;transform:none}100.00%{opacity:0;transform:translateY(-8px)}100%{opacity:0;transform:translateY(-8px)}}
+    .l0{animation:l0 12s ease-in-out infinite}.l1{animation:l1 12s ease-in-out infinite}.l2{animation:l2 12s ease-in-out infinite}
+    @media (prefers-reduced-motion: reduce){text{animation:none!important;opacity:0}.l0{opacity:1}}
+  </style>
+  <text class="l0" x="450" y="32" text-anchor="middle">Director of Operations &amp; Technology</text>
+  <text class="l1" x="450" y="32" text-anchor="middle">Hospitality and real estate, run on code</text>
+  <text class="l2" x="450" y="32" text-anchor="middle">Building tools I can host myself</text>
+</svg>

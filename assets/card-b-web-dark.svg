@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="224" viewBox="0 0 520 224" role="img" aria-label="The websites: Astro on Cloudflare">
+  <title>The websites</title>
+  <defs>
+    <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2E8B6A" stop-opacity="0.12"/><stop offset="0.55" stop-color="#2E8B6A" stop-opacity="0"/></linearGradient>
+    <clipPath id="clip"><rect x="1" y="1" width="518" height="222" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="520" height="224" fill="#10181D"/>
+    <rect width="520" height="224" fill="url(#wash)"/>
+    <circle cx="490" cy="-10" r="120" fill="#2E8B6A" opacity="0.108"/>
+    <rect x="0" y="0" width="520" height="4" fill="#2E8B6A"/>
+  </g>
+  <rect x="1" y="1" width="518" height="222" rx="18" fill="none" stroke="#26333A" stroke-width="1.5"/>
+  <g transform="translate(58 62)" color="#2E8B6A">
+    <rect x="-28" y="-28" width="56" height="56" rx="16" fill="#2E8B6A" opacity="0.14"/>
+    <rect x="-15" y="-12" width="30" height="24" rx="3.5" fill="none" stroke="currentColor" stroke-width="2.4"/><line x1="-15" y1="-5" x2="15" y2="-5" stroke="currentColor" stroke-width="2.2"/><circle cx="-10.5" cy="-8.5" r="1.4" fill="currentColor"/><circle cx="-6" cy="-8.5" r="1.4" fill="currentColor"/>
+  </g>
+  <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <text x="104" y="56" font-size="23" font-weight="700" fill="#F5F1EA">The websites</text>
+    <text x="104" y="80" font-size="13.5" font-weight="600" letter-spacing="0.3" fill="#2E8B6A">Astro on Cloudflare</text>
+    <text x="30" y="126" font-size="15.5" fill="#C9D2D8">Fast sites people book, buy and browse on: Sunny</text>
+    <text x="30" y="149" font-size="15.5" fill="#C9D2D8">Orange Stays, Belloise Realty, Now Citizens, Sallive</text>
+    <text x="30" y="172" font-size="15.5" fill="#C9D2D8">and more.</text>
+    <line x1="30" y1="186" x2="490" y2="186" stroke="#26333A" stroke-width="1"/>
+    <text x="30" y="209" font-size="13" font-weight="600" letter-spacing="0.4" fill="#8B99A2">Astro · TypeScript · Workers</text>
+    <text x="490" y="209" text-anchor="end" font-size="15" font-weight="700" fill="#2E8B6A">→</text>
+  </g>
+</svg>

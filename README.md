@@ -1,48 +1,59 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Tory Belloise — Operations & Technology · Hospitality · Real Estate" width="100%">
-  <br>
-  <img src="https://readme-typing-svg.demolab.com?font=DM+Sans&weight=600&size=22&duration=4000&pause=1200&color=EA580C&center=true&vCenter=true&width=640&height=36&lines=Director+of+Ops+%26+Technology;Hospitality+%26+Real+Estate;Building+tools+I+can+host+myself" alt="Director of Ops and Technology">
+  <img src="assets/banner.svg" alt="Tory Belloise: operations and technology for hospitality and real estate, from Clearwater Beach to Waterford" width="100%">
+  <img src="assets/tagline.svg" alt="Director of Operations and Technology. Hospitality and real estate, run on code. Building tools I can host myself." width="80%">
 </div>
 
-## Hi, I'm Tory
+<br>
 
-I build and run the systems behind hospitality and real estate businesses, from Clearwater Beach to Waterford. I prefer tools I can host myself, and I run my own Debian server.
+### Hi, I'm Tory 👋
 
-## What I'm working on
+I build and run the systems behind hospitality and real estate businesses, from Clearwater Beach to Waterford: the websites guests book on, the tools teams work from, and the screens in the rooms. I prefer tools I can host myself, and I run my own Debian server.
 
-- **[Sunny Orange Stays](https://sunnyorangestays.com)** — Vacation rental management for Pinellas County beach-area properties. I direct operations and technology: the website, ops portal, newsletters, revenue management, and guest experience.
-- **[Belloise Realty](https://belloiserealty.com)** — My family's Pinellas County real estate firm. I'm a Broker Associate and REALTOR®.
-- **[Number Nine Hotel](https://numbernine.ie)** — A 12-room smart hotel in Waterford, Ireland. I run the social and the tech: the website, the staff hub, and the in-room TVs.
-- **[Now Citizens](https://nowcitizens.com)** — Genealogists helping people claim Italian and Irish citizenship by descent.
+<br>
 
-## Things I've built
+### 🌅 What I'm working on
 
-- **[tory.expert](https://tory.expert)** — My personal site and living CV: the ventures, the work behind them, and a few games.
-- **Going Mary** — A media app for Stremio, Jellyfin, and WebDAV servers, on Apple TV, iPhone, iPad, Mac, and other screens.
-- **[Dashy Boards](https://dashy-boards.vercel.app)** — Turn a Google Sheet into a dashboard by describing it in plain English.
-- The public sites for the ventures above, plus the operations tools behind them.
+<p align="center">
+  <a href="https://sunnyorangestays.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-v-sunny-dark.svg"><img src="assets/card-v-sunny-light.svg" width="49%" alt="Sunny Orange Stays: vacation rental management in Pinellas County, Florida"></picture></a>
+  <a href="https://www.belloiserealty.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-v-belloise-dark.svg"><img src="assets/card-v-belloise-light.svg" width="49%" alt="Belloise Realty: real estate brokerage in Pinellas County"></picture></a>
+</p>
+<p align="center">
+  <a href="https://numbernine.ie"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-v-nine-dark.svg"><img src="assets/card-v-nine-light.svg" width="49%" alt="Number Nine Hotel: a 12-room smart hotel in Waterford, Ireland"></picture></a>
+  <a href="https://nowcitizens.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-v-citizens-dark.svg"><img src="assets/card-v-citizens-light.svg" width="49%" alt="Now Citizens: Italian and Irish citizenship by descent"></picture></a>
+</p>
 
-## Tech I work with
+<br>
 
-<div align="center">
+### 🛠️ Things I've built
 
-![TypeScript](https://img.shields.io/badge/TypeScript-0A3D42?style=for-the-badge&logo=typescript&logoColor=67C8FF)
-![JavaScript](https://img.shields.io/badge/JavaScript-0A3D42?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Swift](https://img.shields.io/badge/Swift-0A3D42?style=for-the-badge&logo=swift&logoColor=F05138)
-![PHP](https://img.shields.io/badge/PHP-0A3D42?style=for-the-badge&logo=php&logoColor=777BB4)
-![HTML5](https://img.shields.io/badge/HTML5-0A3D42?style=for-the-badge&logo=html5&logoColor=E34F26)
-![Astro](https://img.shields.io/badge/Astro-0A3D42?style=for-the-badge&logo=astro&logoColor=FF5D01)
-![Next.js](https://img.shields.io/badge/Next.js-0A3D42?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-0A3D42?style=for-the-badge&logo=cloudflare&logoColor=F38020)
-![WordPress](https://img.shields.io/badge/WordPress-0A3D42?style=for-the-badge&logo=wordpress&logoColor=21759B)
+<p align="center">
+  <a href="https://tory.expert/#pj-hotel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-b-central-dark.svg"><img src="assets/card-b-central-light.svg" width="49%" alt="Nine Central: the hotel operations hub, on the web and iPhone"></picture></a>
+  <a href="https://tory.expert/#pj-hotel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-b-tv-dark.svg"><img src="assets/card-b-tv-light.svg" width="49%" alt="In-room TV channel for Roku and Google TV"></picture></a>
+</p>
+<p align="center">
+  <a href="https://tory.expert/#pj-apps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-b-mary-dark.svg"><img src="assets/card-b-mary-light.svg" width="49%" alt="Going Mary: a media app for Stremio, Jellyfin and WebDAV servers"></picture></a>
+  <a href="https://tory.expert/#pj-apps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-b-later-dark.svg"><img src="assets/card-b-later-light.svg" width="49%" alt="Later Mail: a Thunderbird add-on for scheduling email"></picture></a>
+</p>
+<p align="center">
+  <a href="https://tory.expert"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-b-cv-dark.svg"><img src="assets/card-b-cv-light.svg" width="49%" alt="tory.expert: my living CV"></picture></a>
+  <a href="https://tory.expert/#pj-sites"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-b-web-dark.svg"><img src="assets/card-b-web-light.svg" width="49%" alt="The websites: Astro on Cloudflare"></picture></a>
+</p>
 
-</div>
+<p align="center"><sub>More detail, screenshots and the stack behind each one on <a href="https://tory.expert/#projects">tory.expert</a>. The code is private.</sub></p>
 
-## Connect
+<br>
 
-<div align="center">
+### ⚡ Tech I work with
 
-[![tory.expert](https://img.shields.io/badge/tory.expert-EA580C?style=for-the-badge)](https://tory.expert)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/torybelloise)
+<p align="center">
+  <img src="https://img.shields.io/badge/TypeScript-0A3D42?style=for-the-badge&logo=typescript&logoColor=67C8FF" alt="TypeScript"> <img src="https://img.shields.io/badge/JavaScript-0A3D42?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript"> <img src="https://img.shields.io/badge/Astro-0A3D42?style=for-the-badge&logo=astro&logoColor=FF5D01" alt="Astro"> <img src="https://img.shields.io/badge/Swift-0A3D42?style=for-the-badge&logo=swift&logoColor=F05138" alt="Swift"> <img src="https://img.shields.io/badge/PHP-0A3D42?style=for-the-badge&logo=php&logoColor=A5A8E0" alt="PHP"> <img src="https://img.shields.io/badge/WordPress-0A3D42?style=for-the-badge&logo=wordpress&logoColor=8FC1E3" alt="WordPress"> <img src="https://img.shields.io/badge/Cloudflare-0A3D42?style=for-the-badge&logo=cloudflare&logoColor=F38020" alt="Cloudflare"> <img src="https://img.shields.io/badge/Next.js-0A3D42?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/HTML5-0A3D42?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5"> <img src="https://img.shields.io/badge/Debian-0A3D42?style=for-the-badge&logo=debian&logoColor=FF4F8B" alt="Debian"> <img src="https://img.shields.io/badge/Docker-0A3D42?style=for-the-badge&logo=docker&logoColor=4FB3F6" alt="Docker">
+</p>
 
-</div>
+<br>
+
+<p align="center">
+  <a href="https://tory.expert"><img src="https://img.shields.io/badge/tory.expert-EA580C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="tory.expert"></a>
+  <a href="https://www.linkedin.com/in/torybelloise"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
+
+<!-- Cards, banner and tagline are generated: edit scripts/cards.mjs, then run node scripts/cards.mjs -->
