@@ -46,14 +46,15 @@ I build and run the systems behind hospitality and real estate businesses, from 
 ### ⚡ Tech I work with
 
 <p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-0A3D42?style=for-the-badge&logo=typescript&logoColor=67C8FF" alt="TypeScript"> <img src="https://img.shields.io/badge/JavaScript-0A3D42?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript"> <img src="https://img.shields.io/badge/Astro-0A3D42?style=for-the-badge&logo=astro&logoColor=FF5D01" alt="Astro"> <img src="https://img.shields.io/badge/Swift-0A3D42?style=for-the-badge&logo=swift&logoColor=F05138" alt="Swift"> <img src="https://img.shields.io/badge/PHP-0A3D42?style=for-the-badge&logo=php&logoColor=A5A8E0" alt="PHP"> <img src="https://img.shields.io/badge/WordPress-0A3D42?style=for-the-badge&logo=wordpress&logoColor=8FC1E3" alt="WordPress"> <img src="https://img.shields.io/badge/Cloudflare-0A3D42?style=for-the-badge&logo=cloudflare&logoColor=F38020" alt="Cloudflare"> <img src="https://img.shields.io/badge/Next.js-0A3D42?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/HTML5-0A3D42?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5"> <img src="https://img.shields.io/badge/Debian-0A3D42?style=for-the-badge&logo=debian&logoColor=FF4F8B" alt="Debian"> <img src="https://img.shields.io/badge/Docker-0A3D42?style=for-the-badge&logo=docker&logoColor=4FB3F6" alt="Docker">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-dark.svg"><img src="assets/tech-light.svg" width="100%" alt="Languages: TypeScript, JavaScript, Swift, PHP, HTML5. Frameworks: Astro, Next.js, WordPress. Hosting and ops: Cloudflare, Debian, Docker."></picture>
 </p>
 
 <br>
 
 <p align="center">
-  <a href="https://tory.expert"><img src="https://img.shields.io/badge/tory.expert-EA580C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="tory.expert"></a>
-  <a href="https://www.linkedin.com/in/torybelloise"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://tory.expert"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-site-dark.svg"><img src="assets/btn-site-light.svg" width="280" alt="tory.expert: my living CV"></picture></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/torybelloise"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" width="280" alt="LinkedIn: in/torybelloise"></picture></a>
 </p>
 
 <!-- Cards, banner and tagline are generated: edit scripts/cards.mjs, then run node scripts/cards.mjs -->

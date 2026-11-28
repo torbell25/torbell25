@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="68" viewBox="0 0 280 68" role="img" aria-label="tory.expert">
+  <rect x="1" y="1" width="278" height="66" rx="16" fill="#10181D" stroke="#26333A" stroke-width="1.5"/>
+  <g transform="translate(36 34)"><circle r="20" fill="#EA580C"/><circle r="10" fill="none" stroke="#fff" stroke-width="2"/><ellipse rx="4.2" ry="10" fill="none" stroke="#fff" stroke-width="1.8"/><line x1="-10" x2="10" stroke="#fff" stroke-width="1.8"/></g>
+  <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <text x="70" y="30" font-size="18" font-weight="700" fill="#F5F1EA">tory.expert</text>
+    <text x="70" y="50" font-size="13" font-weight="500" fill="#9AA8B1">My living CV</text>
+    <text x="256" y="40" text-anchor="end" font-size="20" font-weight="700" fill="#EA580C">↗</text>
+  </g>
+</svg>

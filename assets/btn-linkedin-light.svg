@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="68" viewBox="0 0 280 68" role="img" aria-label="LinkedIn">
+  <rect x="1" y="1" width="278" height="66" rx="16" fill="#FFFFFF" stroke="#E4DED3" stroke-width="1.5"/>
+  <g transform="translate(36 34)"><circle r="20" fill="#0A66C2"/><rect x="-11" y="-11" width="22" height="22" rx="4" fill="#fff"/><text x="0" y="6" text-anchor="middle" font-size="15" font-weight="800" fill="#0A66C2" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">in</text></g>
+  <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <text x="70" y="30" font-size="18" font-weight="700" fill="#13232B">LinkedIn</text>
+    <text x="70" y="50" font-size="13" font-weight="500" fill="#5B6770">in/torybelloise</text>
+    <text x="256" y="40" text-anchor="end" font-size="20" font-weight="700" fill="#0A66C2">↗</text>
+  </g>
+</svg>

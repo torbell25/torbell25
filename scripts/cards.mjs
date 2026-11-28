@@ -222,6 +222,69 @@ function banner() {
 `;
 }
 
+// Tech panel: logo tiles in three groups. Logos from scripts/icons.json (simple-icons, CC0).
+const LOGOS = JSON.parse(fs.readFileSync(new URL('./icons.json', import.meta.url)));
+const LOGO_DARK = { nextdotjs: '#FFFFFF', debian: '#F0627A', wordpress: '#5DB0DD', php: '#A9ACE6', typescript: '#5A9BE6' };
+const LOGO_LIGHT = { nextdotjs: '#111111' };
+const TECH = [
+  { name: 'Languages', items: ['typescript', 'javascript', 'swift', 'php', 'html5'] },
+  { name: 'Frameworks', items: ['astro', 'nextdotjs', 'wordpress'] },
+  { name: 'Hosting & ops', items: ['cloudflare', 'debian', 'docker'] },
+];
+function tech(t) {
+  const T = THEMES[t], TW = 84, TH = 92, G = 10, PAD = 18, GAP = 16, TOP = 44;
+  let x = 0, groups = '';
+  for (const g of TECH) {
+    const w = PAD * 2 + g.items.length * TW + (g.items.length - 1) * G;
+    const tiles = g.items.map((k, i) => {
+      const L = LOGOS[k], col = (t === 'dark' ? LOGO_DARK : LOGO_LIGHT)[k] || L.hex;
+      const tx = PAD + i * (TW + G);
+      const tint = L.hex === '#000000' ? col : L.hex;
+      return `<g transform="translate(${tx} ${TOP})">
+        <rect width="${TW}" height="${TH}" rx="14" fill="${tint}" fill-opacity="${t === 'dark' ? 0.1 : 0.07}" stroke="${tint}" stroke-opacity="${t === 'dark' ? 0.35 : 0.25}"/>
+        <g transform="translate(${TW/2 - 17} 16) scale(${34/24})"><path d="${L.d}" fill="${col}"/></g>
+        <text x="${TW/2}" y="${TH - 14}" text-anchor="middle" font-size="12.5" font-weight="600" fill="${T.body}">${esc(L.title)}</text>
+      </g>`;
+    }).join('');
+    groups += `<g transform="translate(${x} 0)">
+      <rect x="1" y="1" width="${w - 2}" height="${TOP + TH + PAD - 2}" rx="18" fill="${T.bg}" stroke="${T.border}" stroke-width="1.5"/>
+      <text x="${PAD}" y="28" font-size="12" font-weight="700" letter-spacing="1.6" fill="${T.kick}">${esc(g.name.toUpperCase())}</text>
+      ${tiles}
+    </g>`;
+    x += w + GAP;
+  }
+  const W = x - GAP, H = TOP + TH + PAD;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Tech I work with: ${TECH.map(g => g.items.map(k => LOGOS[k].title).join(', ')).join('; ')}">
+  <g font-family="${FONT}">${groups}</g>
+</svg>
+`;
+}
+
+// Connect buttons.
+const BUTTONS = [
+  { id: 'site', label: 'tory.expert', sub: 'My living CV', accent: '#EA580C',
+    icon: `<circle r="10" fill="none" stroke="#fff" stroke-width="2"/><ellipse rx="4.2" ry="10" fill="none" stroke="#fff" stroke-width="1.8"/><line x1="-10" x2="10" stroke="#fff" stroke-width="1.8"/>` },
+  { id: 'linkedin', label: 'LinkedIn', sub: 'in/torybelloise', accent: '#0A66C2',
+    icon: `<rect x="-11" y="-11" width="22" height="22" rx="4" fill="#fff"/><text x="0" y="6" text-anchor="middle" font-size="15" font-weight="800" fill="#0A66C2" font-family="${FONT}">in</text>` },
+];
+function button(b, t) {
+  const T = THEMES[t], W = 280, H = 68;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(b.label)}">
+  <rect x="1" y="1" width="${W-2}" height="${H-2}" rx="16" fill="${T.bg}" stroke="${T.border}" stroke-width="1.5"/>
+  <g transform="translate(36 34)"><circle r="20" fill="${b.accent}"/>${b.icon}</g>
+  <g font-family="${FONT}">
+    <text x="70" y="30" font-size="18" font-weight="700" fill="${T.title}">${esc(b.label)}</text>
+    <text x="70" y="50" font-size="13" font-weight="500" fill="${T.kick}">${esc(b.sub)}</text>
+    <text x="${W-24}" y="40" text-anchor="end" font-size="20" font-weight="700" fill="${b.accent}">↗</text>
+  </g>
+</svg>
+`;
+}
+for (const t of Object.keys(THEMES)) {
+  fs.writeFileSync(new URL(`tech-${t}.svg`, OUT), tech(t));
+  for (const b of BUTTONS) fs.writeFileSync(new URL(`btn-${b.id}-${t}.svg`, OUT), button(b, t));
+}
+
 fs.writeFileSync(new URL('banner.svg', OUT), banner());
 for (const c of CARDS) for (const t of Object.keys(THEMES)) fs.writeFileSync(new URL(`card-${c.id}-${t}.svg`, OUT), card(c, t));
 fs.writeFileSync(new URL('tagline.svg', OUT), tagline());
