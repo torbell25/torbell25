@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Tory Belloise: operations and technology for hospitality and real estate, from Clearwater Beach to Waterford" width="100%">
+  <img src="assets/banner.svg" alt="Tory Belloise: operations and technology for hospitality and real estate, from Clearwater Beach, Florida to Waterford, Ireland" width="100%">
   <img src="assets/tagline.svg" alt="Director of Operations and Technology. Hospitality and real estate, run on code. Building tools I can host myself." width="80%">
 </div>
 
