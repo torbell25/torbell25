@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.jpg" alt="Tory Belloise: operations and technology for hospitality and real estate, from Clearwater Beach, Florida to Waterford, Ireland" width="100%">
+  <img src="assets/banner-20261129.jpg" alt="Tory Belloise: operations and technology for hospitality and real estate, from Clearwater Beach, Florida to Waterford, Ireland" width="100%">
   <img src="assets/tagline.svg" alt="Hospitality and real estate, run on code. Sunny Orange Stays, Belloise Realty, Number Nine, Now Citizens. Building tools I can host myself." width="80%">
 </div>
 
