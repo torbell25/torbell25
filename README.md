@@ -7,7 +7,7 @@
 
 ### Hi, I'm Tory 👋
 
-I build and run the systems behind hospitality and real estate businesses, from Clearwater Beach to Waterford: the websites guests book on, the tools teams work from, and the screens in the rooms. I prefer tools I can host myself, and I run my own Debian server.
+I build and run the systems behind hospitality and real estate businesses, from Clearwater Beach, Florida to Waterford, Ireland: the websites guests book on, the tools teams work from, and the screens in the rooms. I prefer tools I can host myself, and I run my own Debian server.
 
 <br>
 
