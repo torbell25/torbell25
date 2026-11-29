@@ -114,38 +114,52 @@ function tagline() {
 
 // Tech panel: logo tiles in three groups. Logos from scripts/icons.json (simple-icons, CC0).
 const LOGOS = JSON.parse(fs.readFileSync(new URL('./icons.json', import.meta.url)));
-const LOGO_DARK = { nextdotjs: '#FFFFFF', debian: '#F0627A', wordpress: '#5DB0DD', php: '#A9ACE6', typescript: '#5A9BE6' };
+const LOGO_DARK = { nextdotjs: '#FFFFFF', debian: '#F0627A', wordpress: '#5DB0DD', php: '#A9ACE6', typescript: '#5A9BE6',
+  roku: '#A574DE', css: '#A57EE0', mysql: '#74A9D6', python: '#6FA8DC', kotlin: '#9D7FFF' };
 const LOGO_LIGHT = { nextdotjs: '#111111' };
+// Each inner array is one row of panels.
 const TECH = [
-  { name: 'Languages', items: ['typescript', 'javascript', 'swift', 'php', 'html5'] },
-  { name: 'Frameworks', items: ['astro', 'nextdotjs', 'wordpress'] },
-  { name: 'Hosting & ops', items: ['cloudflare', 'debian', 'docker'] },
+  [{ name: 'Languages', items: ['typescript', 'javascript', 'swift', 'kotlin', 'php', 'python', 'roku', 'mysql', 'html5', 'css', 'gnubash'] }],
+  [{ name: 'Frameworks & runtimes', items: ['astro', 'nextdotjs', 'wordpress', 'nodedotjs', 'capacitor'] },
+   { name: 'Hosting & ops', items: ['cloudflare', 'debian', 'docker', 'nginx', 'githubactions'] }],
 ];
 function tech(t) {
   const T = THEMES[t], TW = 84, TH = 92, G = 10, PAD = 18, GAP = 16, TOP = 44;
-  let x = 0, groups = '';
-  for (const g of TECH) {
-    const w = PAD * 2 + g.items.length * TW + (g.items.length - 1) * G;
-    const tiles = g.items.map((k, i) => {
-      const L = LOGOS[k], col = (t === 'dark' ? LOGO_DARK : LOGO_LIGHT)[k] || L.hex;
-      const tx = PAD + i * (TW + G);
-      const tint = L.hex === '#000000' ? col : L.hex;
-      return `<g transform="translate(${tx} ${TOP})">
+  const PH = TOP + TH + PAD;
+  const panelW = g => PAD * 2 + g.items.length * TW + (g.items.length - 1) * G;
+  const rowW = r => r.reduce((a, g) => a + panelW(g), 0) + (r.length - 1) * GAP;
+  const W = Math.max(...TECH.map(rowW));
+  let out = '';
+  TECH.forEach((row, ri) => {
+    // Stretch the row's panels to the full width, sharing the spare space evenly.
+    const spare = (W - rowW(row)) / row.length;
+    let x = 0; const y = ri * (PH + GAP);
+    for (const g of row) {
+      const w = panelW(g) + spare;
+      // Spread the tiles across the panel; the heading lines up with the first tile.
+      const n = g.items.length, gap = n > 1 ? (w - PAD * 2 - n * TW) / (n - 1) : 0;
+      const tiles = g.items.map((k, i) => {
+        const L = LOGOS[k], col = (t === 'dark' ? LOGO_DARK : LOGO_LIGHT)[k] || L.hex;
+        const tint = L.hex === '#000000' ? col : L.hex;
+        const tx = PAD + i * (TW + gap);
+        return `<g transform="translate(${tx} ${TOP})">
         <rect width="${TW}" height="${TH}" rx="14" fill="${tint}" fill-opacity="${t === 'dark' ? 0.1 : 0.07}" stroke="${tint}" stroke-opacity="${t === 'dark' ? 0.35 : 0.25}"/>
         <g transform="translate(${TW/2 - 17} 16) scale(${34/24})"><path d="${L.d}" fill="${col}"/></g>
-        <text x="${TW/2}" y="${TH - 14}" text-anchor="middle" font-size="12.5" font-weight="600" fill="${T.body}">${esc(L.title)}</text>
+        <text x="${TW/2}" y="${TH - 14}" text-anchor="middle" font-size="${L.title.length > 10 ? 11.5 : 12.5}" font-weight="600" fill="${T.body}">${esc(L.title)}</text>
       </g>`;
-    }).join('');
-    groups += `<g transform="translate(${x} 0)">
-      <rect x="1" y="1" width="${w - 2}" height="${TOP + TH + PAD - 2}" rx="18" fill="${T.bg}" stroke="${T.border}" stroke-width="1.5"/>
+      }).join('');
+      out += `<g transform="translate(${x} ${y})">
+      <rect x="1" y="1" width="${w - 2}" height="${PH - 2}" rx="18" fill="${T.bg}" stroke="${T.border}" stroke-width="1.5"/>
       <text x="${PAD}" y="28" font-size="12" font-weight="700" letter-spacing="1.6" fill="${T.kick}">${esc(g.name.toUpperCase())}</text>
       ${tiles}
     </g>`;
-    x += w + GAP;
-  }
-  const W = x - GAP, H = TOP + TH + PAD;
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Tech I work with: ${TECH.map(g => g.items.map(k => LOGOS[k].title).join(', ')).join('; ')}">
-  <g font-family="${FONT}">${groups}</g>
+      x += w + GAP;
+    }
+  });
+  const H = TECH.length * (PH + GAP) - GAP;
+  const all = TECH.flat();
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc('Tech I work with: ' + all.map(g => g.name + ': ' + g.items.map(k => LOGOS[k].title).join(', ')).join('; '))}">
+  <g font-family="${FONT}">${out}</g>
 </svg>
 `;
 }
