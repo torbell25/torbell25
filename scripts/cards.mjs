@@ -205,11 +205,7 @@ function banner() {
   <path d="M1050 400 C 1090 352, 1150 326, 1210 318 C 1240 314, 1262 314, 1280 316" fill="none" stroke="#FDBA74" stroke-opacity=".25" stroke-width="1.2"/>
   ${palm(1170, 168, 0.95)}${palm(1232, 206, 0.68, -1)}
   <rect width="${W}" height="${H}" fill="url(#fade)"/>
-  <g font-family="${FONT}">
-    <g transform="translate(72 70)">
-      <rect x=".75" y=".75" width="50.5" height="50.5" rx="13" fill="#03181B" fill-opacity=".35" stroke="#FDE68A" stroke-width="1.5"/>
-      <text x="26" y="33.5" text-anchor="middle" font-size="19" font-weight="800" letter-spacing=".5" fill="url(#name)">TB</text>
-    </g>
+  <g font-family="${FONT}" transform="translate(0 -22)">
     <text x="70" y="186" font-size="72" font-weight="800" letter-spacing="5" fill="url(#name)">TORY BELLOISE</text>
     <rect x="72" y="208" width="440" height="2" fill="url(#rule)"/>
     <text x="72" y="242" font-size="18" font-weight="600" letter-spacing="3.6" fill="#FDE68A">OPERATIONS &amp; TECHNOLOGY</text>
