@@ -41,7 +41,7 @@ const CARDS = [
     body: 'Built for Stremio, Jellyfin and WebDAV servers, on Apple TV, iPhone, iPad, Mac, Android TV, Roku and Samsung TV.', foot: 'Swift · SwiftUI' },
   { id: 'b-later', icon: 'mail', accent: '#C98A12', title: 'Later Mail', kicker: 'Thunderbird add-on',
     body: 'Pick a time and the email goes out then. Started as a fork of the open-source Send Later add-on.', foot: 'JavaScript · Thunderbird' },
-  { id: 'b-cv', icon: 'cv', accent: '#EA580C', title: 'tory.expert', kicker: 'My living CV',
+  { id: 'b-cv', icon: 'cv', accent: '#4F7FBF', title: 'tory.expert', kicker: 'My living CV',
     body: 'Ventures, experience, credentials and the work behind them, kept up to date. Fast, private and readable by AI assistants.', foot: 'tory.expert' },
   { id: 'b-web', icon: 'web', accent: '#2E8B6A', title: 'The websites', kicker: 'Astro on Cloudflare',
     body: 'Fast sites people book, buy and browse on: Sunny Orange Stays, Belloise Realty, Now Citizens, Sallive and more.', foot: 'Astro · TypeScript · Workers' },
@@ -93,7 +93,7 @@ function card(c, t) {
 
 // Animated tagline: three lines that fade in and out in turn (motion off when reduced motion is set).
 function tagline() {
-  const L = ['Director of Operations & Technology', 'Hospitality and real estate, run on code', 'Building tools I can host myself'];
+  const L = ['Hospitality and real estate, run on code', 'Sunny Orange Stays · Belloise Realty · Number Nine · Now Citizens', 'Building tools I can host myself'];
   const n = L.length, dur = n * 4;
   const kf = L.map((_, i) => {
     const a = (i / n) * 100, b = ((i + 1) / n) * 100;
@@ -101,7 +101,7 @@ function tagline() {
   }).join('');
   return `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="48" viewBox="0 0 900 48" role="img" aria-label="${esc(L.join('. '))}">
   <style>
-    text{font-family:${FONT};font-size:23px;font-weight:650;fill:#EA580C;opacity:0}
+    text{font-family:${FONT};font-size:23px;font-weight:650;fill:#4F7FBF;opacity:0}
     ${kf}
     ${L.map((_,i)=>`.l${i}{animation:l${i} ${dur}s ease-in-out infinite}`).join('')}
     @media (prefers-reduced-motion: reduce){text{animation:none!important;opacity:0}.l0{opacity:1}}
@@ -111,112 +111,6 @@ function tagline() {
 `;
 }
 
-
-// Banner: sunset over the water, with drifting waves, a breathing sun, a shimmering
-// reflection and twinkling stars. All motion stops under prefers-reduced-motion.
-function wavePath(P, A, y, extra, bottom = 400) {
-  let d = `M0 ${y}`;
-  for (let x = 0; x < 1280 + P; x += P) {
-    d += ` C ${x + P*0.25} ${y - A}, ${x + P*0.25} ${y - A}, ${x + P*0.5} ${y}`;
-    d += ` C ${x + P*0.75} ${y + A}, ${x + P*0.75} ${y + A}, ${x + P} ${y}`;
-  }
-  return extra ? d : d + ` L ${1280 + 2*P} ${bottom} L 0 ${bottom} Z`;
-}
-function palm(x, y, s, flip = 1) {
-  const fr = [[-62,-6],[-48,-30],[-18,-42],[16,-40],[46,-24],[60,4],[34,-4],[-34,2]];
-  const fronds = fr.map(([dx,dy]) => `<path d="M0 0 Q ${dx*0.45} ${dy-16}, ${dx} ${dy} Q ${dx*0.5} ${dy-6}, 0 0 Z"/>`).join('');
-  return `<g transform="translate(${x} ${y}) scale(${s*flip} ${s})" fill="#04181B">
-    <path d="M-3 170 C 4 120, 2 60, 10 0 L 16 2 C 10 60, 14 120, 7 170 Z"/>
-    <g transform="translate(13 0)">${fronds}<circle r="5" cx="2" cy="4"/></g>
-  </g>`;
-}
-function banner() {
-  const W = 1280, H = 400, SX = 1010, SY = 150, HZ = 262;
-  const stars = [[640,52,1.6],[702,96,1.1],[566,128,1.2],[820,40,1.4],[760,148,1],[880,108,1.2],[600,74,1],[540,40,1.3],[910,58,1]];
-  const glints = Array.from({length: 11}, (_, i) => {
-    const y = HZ + 10 + i * 11, w = 120 - i * 7 + (i % 2 ? 18 : 0);
-    return `<rect class="gl g${i % 4}" x="${SX - w/2}" y="${y}" width="${w}" height="2.2" rx="1.1" fill="#FEF3C7" opacity="${(0.9 - i*0.05).toFixed(2)}"/>`;
-  }).join('');
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-labelledby="t d">
-  <title id="t">Tory Belloise</title>
-  <desc id="d">Operations and technology for hospitality and real estate, from Clearwater Beach, Florida to Waterford, Ireland.</desc>
-  <style>
-    .drift1{animation:dr1 22s linear infinite}.drift2{animation:dr2 16s linear infinite}.drift3{animation:dr3 11s linear infinite}
-    @keyframes dr1{to{transform:translateX(-640px)}}@keyframes dr2{to{transform:translateX(-480px)}}@keyframes dr3{to{transform:translateX(-400px)}}
-    .halo{animation:breathe 7s ease-in-out infinite;transform-origin:${SX}px ${SY}px}
-    @keyframes breathe{0%,100%{opacity:.85;transform:scale(1)}50%{opacity:1;transform:scale(1.06)}}
-    .ring{animation:ring 7s ease-out infinite;transform-origin:${SX}px ${SY}px;opacity:0}
-    .ring2{animation-delay:3.5s}
-    @keyframes ring{0%{opacity:.35;transform:scale(1)}100%{opacity:0;transform:scale(2.3)}}
-    .gl{animation:glint 3.2s ease-in-out infinite}.g1{animation-delay:-.8s}.g2{animation-delay:-1.6s}.g3{animation-delay:-2.4s}
-    @keyframes glint{0%,100%{opacity:.15}50%{opacity:.8}}
-    .st{animation:tw 4s ease-in-out infinite}.st:nth-child(2n){animation-delay:-1.3s}.st:nth-child(3n){animation-delay:-2.6s}
-    @keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
-    .birds{animation:fly 40s linear infinite}
-    @keyframes fly{from{transform:translate(-120px,0)}to{transform:translate(1400px,-40px)}}
-    @media (prefers-reduced-motion: reduce){*{animation:none!important}.ring{opacity:0}}
-  </style>
-  <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="0.15">
-      <stop offset="0" stop-color="#03181B"/><stop offset=".3" stop-color="#0A3D42"/><stop offset=".55" stop-color="#7C2D12"/>
-      <stop offset=".78" stop-color="#EA580C"/><stop offset="1" stop-color="#F59E0B"/>
-    </linearGradient>
-    <linearGradient id="skyV" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#03181B" stop-opacity=".55"/><stop offset=".55" stop-color="#03181B" stop-opacity="0"/>
-      <stop offset="1" stop-color="#FDBA74" stop-opacity=".18"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="${SX}" cy="${SY}" r="260" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FFF7ED"/><stop offset=".16" stop-color="#FDE68A" stop-opacity=".95"/>
-      <stop offset=".42" stop-color="#FB923C" stop-opacity=".45"/><stop offset="1" stop-color="#EA580C" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="core" cx="38%" cy="34%" r="72%">
-      <stop offset="0" stop-color="#FFFBEB"/><stop offset=".5" stop-color="#FDE68A"/><stop offset="1" stop-color="#F59E0B"/>
-    </radialGradient>
-    <linearGradient id="w1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F97316" stop-opacity=".45"/><stop offset=".3" stop-color="#0F766E" stop-opacity=".7"/><stop offset="1" stop-color="#042F2E"/></linearGradient>
-    <linearGradient id="w2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#115E59"/><stop offset="1" stop-color="#022624"/></linearGradient>
-    <linearGradient id="w3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05262A"/><stop offset="1" stop-color="#010B0D"/></linearGradient>
-    <linearGradient id="name" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFBEB"/><stop offset="1" stop-color="#FCD98A"/></linearGradient>
-    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FDE68A"/><stop offset=".7" stop-color="#FDBA74" stop-opacity=".35"/><stop offset="1" stop-color="#FDBA74" stop-opacity="0"/></linearGradient>
-    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#03181B" stop-opacity=".55"/><stop offset=".45" stop-color="#03181B" stop-opacity="0"/></linearGradient>
-    <clipPath id="water"><rect x="0" y="${HZ}" width="${W}" height="${H-HZ}"/></clipPath>
-  </defs>
-  <rect width="${W}" height="${H}" fill="url(#sky)"/>
-  <rect width="${W}" height="${H}" fill="url(#skyV)"/>
-  <g fill="#FFFBEB">${stars.map(([x,y,r])=>`<circle class="st" cx="${x}" cy="${y}" r="${r}"/>`).join('')}</g>
-  <circle class="halo" cx="${SX}" cy="${SY}" r="260" fill="url(#glow)"/>
-  <circle class="ring" cx="${SX}" cy="${SY}" r="66" fill="none" stroke="#FFFBEB" stroke-width="1.2"/>
-  <circle class="ring ring2" cx="${SX}" cy="${SY}" r="66" fill="none" stroke="#FFFBEB" stroke-width="1.2"/>
-  <circle cx="${SX}" cy="${SY}" r="62" fill="url(#core)"/>
-  <circle cx="${SX}" cy="${SY}" r="62" fill="none" stroke="#FFFBEB" stroke-opacity=".4" stroke-width="1.2"/>
-  <g class="birds" fill="none" stroke="#2A1A12" stroke-width="2" stroke-linecap="round" opacity=".55">
-    <path d="M600 92 q7 -7 14 0 q7 -7 14 0"/><path d="M632 76 q5 -5 10 0 q5 -5 10 0"/><path d="M586 70 q4 -4 8 0 q4 -4 8 0"/>
-  </g>
-  <rect x="0" y="${HZ-1}" width="${W}" height="1.2" fill="#FDE68A" opacity=".35"/>
-  <g clip-path="url(#water)">
-    <rect x="0" y="${HZ}" width="${W}" height="${H-HZ}" fill="url(#w1)"/>
-    ${glints}
-    <g class="drift1"><path d="${wavePath(640, 9, 292)}" fill="url(#w1)" opacity=".9"/></g>
-    <g class="drift2"><path d="${wavePath(480, 11, 322)}" fill="url(#w2)"/>
-      <path d="${wavePath(480, 11, 322, true)}" fill="none" stroke="#99F6E4" stroke-opacity=".28" stroke-width="1.4"/></g>
-    <g class="drift3"><path d="${wavePath(400, 8, 360)}" fill="url(#w3)"/>
-      <path d="${wavePath(400, 8, 360, true)}" fill="none" stroke="#FDE68A" stroke-opacity=".22" stroke-width="1.2"/></g>
-  </g>
-  <path d="M1050 400 C 1090 352, 1150 326, 1210 318 C 1240 314, 1262 314, 1280 316 L 1280 400 Z" fill="#03161A"/>
-  <path d="M1050 400 C 1090 352, 1150 326, 1210 318 C 1240 314, 1262 314, 1280 316" fill="none" stroke="#FDBA74" stroke-opacity=".25" stroke-width="1.2"/>
-  ${palm(1170, 168, 0.95)}${palm(1232, 206, 0.68, -1)}
-  <rect width="${W}" height="${H}" fill="url(#fade)"/>
-  <g font-family="${FONT}" transform="translate(0 -22)">
-    <text x="70" y="186" font-size="72" font-weight="800" letter-spacing="5" fill="url(#name)">TORY BELLOISE</text>
-    <rect x="72" y="208" width="440" height="2" fill="url(#rule)"/>
-    <text x="72" y="242" font-size="18" font-weight="600" letter-spacing="3.6" fill="#FDE68A">OPERATIONS &amp; TECHNOLOGY</text>
-    <text x="72" y="272" font-size="15" font-weight="500" letter-spacing="2.6" fill="#CCFBF1">HOSPITALITY  ·  REAL ESTATE  ·  SOFTWARE</text>
-    <g transform="translate(72 318)" font-size="14" letter-spacing="1" fill="#E2E8F0">
-      <text x="0" y="0"><tspan fill="#F97316">●</tspan> Clearwater Beach, Florida<tspan fill="#FDE68A" dx="10">———</tspan><tspan dx="10" fill="#5EEAD4">●</tspan> Waterford, Ireland</text>
-    </g>
-  </g>
-</svg>
-`;
-}
 
 // Tech panel: logo tiles in three groups. Logos from scripts/icons.json (simple-icons, CC0).
 const LOGOS = JSON.parse(fs.readFileSync(new URL('./icons.json', import.meta.url)));
@@ -258,7 +152,7 @@ function tech(t) {
 
 // Connect buttons.
 const BUTTONS = [
-  { id: 'site', label: 'tory.expert', sub: 'My living CV', accent: '#EA580C',
+  { id: 'site', label: 'tory.expert', sub: 'My living CV', accent: '#4F7FBF',
     icon: `<circle r="10" fill="none" stroke="#fff" stroke-width="2"/><ellipse rx="4.2" ry="10" fill="none" stroke="#fff" stroke-width="1.8"/><line x1="-10" x2="10" stroke="#fff" stroke-width="1.8"/>` },
   { id: 'linkedin', label: 'LinkedIn', sub: 'in/torybelloise', accent: '#0A66C2',
     icon: `<rect x="-11" y="-11" width="22" height="22" rx="4" fill="#fff"/><text x="0" y="6" text-anchor="middle" font-size="15" font-weight="800" fill="#0A66C2" font-family="${FONT}">in</text>` },
@@ -281,7 +175,6 @@ for (const t of Object.keys(THEMES)) {
   for (const b of BUTTONS) fs.writeFileSync(new URL(`btn-${b.id}-${t}.svg`, OUT), button(b, t));
 }
 
-fs.writeFileSync(new URL('banner.svg', OUT), banner());
 for (const c of CARDS) for (const t of Object.keys(THEMES)) fs.writeFileSync(new URL(`card-${c.id}-${t}.svg`, OUT), card(c, t));
 fs.writeFileSync(new URL('tagline.svg', OUT), tagline());
 console.log(`wrote ${CARDS.length * 2} cards + tagline`);

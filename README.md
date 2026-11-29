@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Tory Belloise: operations and technology for hospitality and real estate, from Clearwater Beach, Florida to Waterford, Ireland" width="100%">
-  <img src="assets/tagline.svg" alt="Director of Operations and Technology. Hospitality and real estate, run on code. Building tools I can host myself." width="80%">
+  <img src="assets/banner.jpg" alt="Tory Belloise: operations and technology for hospitality and real estate, from Clearwater Beach, Florida to Waterford, Ireland" width="100%">
+  <img src="assets/tagline.svg" alt="Hospitality and real estate, run on code. Sunny Orange Stays, Belloise Realty, Number Nine, Now Citizens. Building tools I can host myself." width="80%">
 </div>
 
 <br>
@@ -57,4 +57,4 @@ I build and run the systems behind hospitality and real estate businesses, from 
   <a href="https://www.linkedin.com/in/torybelloise"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" width="280" alt="LinkedIn: in/torybelloise"></picture></a>
 </p>
 
-<!-- Cards, banner and tagline are generated: edit scripts/cards.mjs, then run node scripts/cards.mjs -->
+<!-- Cards, tech panel, buttons and tagline: edit scripts/cards.mjs, then run node scripts/cards.mjs. Banner: scripts/banner.html -->
