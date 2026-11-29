@@ -46,7 +46,7 @@ I build and run the systems behind hospitality and real estate businesses, from 
 ### ⚡ Tech I work with
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-dark.svg"><img src="assets/tech-light.svg" width="100%" alt="Languages: TypeScript, JavaScript, Swift, Kotlin, PHP, Python, BrightScript, MySQL, HTML5, CSS, Bash. Frameworks and runtimes: Astro, Next.js, WordPress, Node.js, Capacitor. Hosting and ops: Cloudflare, Debian, Docker, Nginx, GitHub Actions."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-v2-dark.svg"><img src="assets/tech-v2-light.svg" width="100%" alt="Languages: TypeScript, JavaScript, Swift, Kotlin, PHP, Python, BrightScript, MySQL, HTML5, CSS, Bash. Frameworks and runtimes: Astro, Next.js, WordPress, Node.js, Capacitor. Hosting and ops: Cloudflare, Debian, Docker, Nginx, GitHub Actions."></picture>
 </p>
 
 <br>

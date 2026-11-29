@@ -185,7 +185,7 @@ function button(b, t) {
 `;
 }
 for (const t of Object.keys(THEMES)) {
-  fs.writeFileSync(new URL(`tech-${t}.svg`, OUT), tech(t));
+  fs.writeFileSync(new URL(`tech-v2-${t}.svg`, OUT), tech(t));
   for (const b of BUTTONS) fs.writeFileSync(new URL(`btn-${b.id}-${t}.svg`, OUT), button(b, t));
 }
 
